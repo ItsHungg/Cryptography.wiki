@@ -1,5 +1,4 @@
-# Wiki
-Welcome to the Cryptography wiki!
+<h2>Welcome to the Cryptography wiki!</h2>
 
 Currently, there is no wiki written yet. But I will do that soon in the future!
 If you have any question, you can answer it [here](https://github.com/ItsHungg/Cryptography/issues).
